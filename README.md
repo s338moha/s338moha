@@ -19,7 +19,10 @@ Computer Science student at Toronto Metropolitan University, focused on **backen
 - LinkedIn: [linkedin.com/in/saad-mohammed-7a2735319](https://www.linkedin.com/in/saad-mohammed-7a2735319/)
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=s338moha&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=s338moha&theme=tokyonight)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=s338moha&theme=tokyonight)
+
+![GitHub streak](https://streak-stats.demolab.com?user=s338moha&theme=tokyonight)
 
 ---
 Feel free to check out my repos and connect!
